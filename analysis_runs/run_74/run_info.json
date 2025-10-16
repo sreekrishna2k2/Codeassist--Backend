@@ -1,0 +1,31 @@
+{
+  "run_id": "run_74",
+  "created_at": "2025-09-19 13:54:47",
+  "status": "created",
+  "description_files": [
+    {
+      "input_file": "analysis_runs\\run_74\\output\\schema_analysis_credit_card_products.csv",
+      "output_file": "analysis_runs\\run_74\\descriptions\\schema_analysis_credit_card_products_with_descriptions.csv",
+      "timestamp": "2025-09-19 13:54:59",
+      "batch_size": 5,
+      "model": "gpt-3.5-turbo",
+      "fields_processed": 18
+    },
+    {
+      "input_file": "analysis_runs\\run_74\\output\\schema_analysis_customer_info.csv",
+      "output_file": "analysis_runs\\run_74\\descriptions\\schema_analysis_customer_info_with_descriptions.csv",
+      "timestamp": "2025-09-19 13:55:06",
+      "batch_size": 5,
+      "model": "gpt-3.5-turbo",
+      "fields_processed": 34
+    }
+  ],
+  "queries": [
+    {
+      "user_query": "top 10 users based on their spending\n",
+      "json_file": "analysis_runs\\run_74\\queries\\query1.json",
+      "timestamp": "2025-09-19 13:56:12",
+      "model": "gpt-4.1"
+    }
+  ]
+}

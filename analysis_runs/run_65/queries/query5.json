@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-19T13:41:43.360652",
+  "user_query": "Custom SQL Query",
+  "sql_query": "SELECT ci.customer_id, ci.age, ci.current_city, cca.card_number, cca.product_name, SUM(ct.amount) AS total_spent FROM credit_card_accounts cca INNER JOIN credit_card_products ccp ON cca.product_code = ccp.product_code INNER JOIN credit_card_transactions ct ON cca.customer_id = ct.customer_id AND cca.product_code = ct.product_code INNER JOIN customer_info ci ON cca.customer_id = ci.customer_id WHERE ccp.card_type = 'MASTERCARD' AND ct.direction = 'Debit' AND ci.current_city IN (SELECT city_name FROM indian_cities) GROUP BY ci.customer_id, ci.age, ci.current_city, cca.card_number, cca.product_name ORDER BY total_spent DESC LIMIT 20",
+  "commentary": "Manually created SQL query",
+  "metadata": {
+    "generated_by": "User",
+    "model": "manual"
+  }
+}

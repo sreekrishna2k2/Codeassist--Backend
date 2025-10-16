@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-19 10:48:14",
+  "user_query": "users who spend the most from india\n",
+  "sql_query": "SELECT\nci.customer_id,\nSUM(ct.amount) AS total_spent\nFROM\ncredit_card_transactions ct\nINNER JOIN customer_info ci\nON ct.customer_id = ci.customer_id\nWHERE\nci.country_code = 'IN'\nAND ct.direction = 'Debit'\nGROUP BY\nci.customer_id\nORDER BY\ntotal_spent DESC\nLIMIT 10;\n\",\n\"commentary\": \"This query identifies the top users from India who spend the most using their credit cards. It joins the 'credit_card_transactions' (ct) table with the 'customer_info' (ci) table on 'customer_id' to associate transactions with customer demographic data. The WHERE clause filters for customers whose 'country_code' is 'IN' (India) and only considers 'Debit' transactions (i.e., spending, not credits/refunds). The query then sums the 'amount' field for each customer to calculate their total spending, groups the results by customer, and orders them in descending order of total spending. The LIMIT 10 clause returns the top 10 spenders from India. Adjust the LIMIT as needed for more or fewer results.\"\n}",
+  "commentary": "{\n\"sql_query\": \"",
+  "metadata": {
+    "generated_by": "SQL Writer Agent",
+    "model": "gpt-4.1"
+  }
+}

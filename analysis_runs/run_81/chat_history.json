@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1758280062632",
+    "userQuery": "Refined query2: select customer city as well",
+    "sqlQuery": "SELECT ci.customer_id, ci.current_city, COUNT(DISTINCT cct.card_serial_number) AS num_cards, COUNT(DISTINCT cct.transaction_serial_number) AS num_transactions FROM customer_info ci JOIN credit_card_transactions cct ON ci.customer_id = cct.customer_id GROUP BY ci.customer_id, ci.current_city HAVING num_cards > 1 AND num_transactions = 1",
+    "commentary": "The original query was selecting the customer_id, the number of unique cards, and the number of unique transactions for each customer. The query was also filtering the results to only include customers with more than one card and exactly one transaction. The additional instruction was to include the customer's city in the selection. This was achieved by adding 'ci.current_city' to the SELECT clause and the GROUP BY clause. The GROUP BY clause was updated to include 'ci.current_city' to ensure that the counts of unique cards and transactions are calculated for each combination of customer_id and current_city.",
+    "timestamp": "2025-09-19T11:07:42.632Z",
+    "executed": false
+  },
+  {
+    "id": "1758280035595",
+    "userQuery": "Saved as query2",
+    "sqlQuery": "SELECT\n  ci.customer_id, \n  COUNT(DISTINCT cct.card_serial_number)\nAS num_cards, COUNT(DISTINCT cct.transaction_serial_number) \nAS num_transactions \nFROM customer_info ci JOIN credit_card_transactions cct \nON ci.customer_id = cct.customer_id \nGROUP BY\n  ci.customer_id\nHAVING num_cards > 1\nAND num_transactions = 1",
+    "commentary": "Saved query (not executed).",
+    "timestamp": "2025-09-19T11:07:15.595Z",
+    "executed": false
+  },
+  {
+    "id": "1758279693524",
+    "userQuery": "users who use one card for transaction but have multiple cards",
+    "sqlQuery": "SELECT ci.customer_id, COUNT(DISTINCT cct.card_serial_number) AS num_cards, COUNT(DISTINCT cct.transaction_serial_number) AS num_transactions FROM customer_info ci JOIN credit_card_transactions cct ON ci.customer_id = cct.customer_id GROUP BY ci.customer_id HAVING num_cards > 1 AND num_transactions = 1",
+    "commentary": "This query retrieves the customer_id from the customer_info table (aliased as 'ci') and joins it with the credit_card_transactions table (aliased as 'cct') on the customer_id field. It then counts the distinct card_serial_number (representing different cards a customer has) and the distinct transaction_serial_number (representing different transactions a customer has made). The GROUP BY clause groups the results by customer_id. The HAVING clause filters the results to only include customers who have more than one card but have made only one transaction. This query assumes that each transaction_serial_number corresponds to a unique transaction and that each card_serial_number corresponds to a unique card. If these assumptions are not correct, the query may not return accurate results.",
+    "timestamp": "2025-09-19T11:01:33.524Z",
+    "executed": false
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-19T14:43:04.128960",
+  "user_query": "Custom SQL Query",
+  "sql_query": "SELECT\n  ci.customer_id,\n  COUNT(DISTINCT cct.card_serial_number)\nAS num_cards, COUNT(DISTINCT cct.transaction_serial_number) \nAS num_transactions \nFROM customer_info ci JOIN credit_card_transactions cct \nON ci.customer_id = cct.customer_id \nWHERE cct.transaction_date >= DATE_SUB(CURRENT_DATE, INTERVAL 1 MONTH) \nGROUP BY\n  ci.customer_id\nHAVING num_cards > 1 \nAND num_transactions = 1",
+  "commentary": "Manually created SQL query",
+  "metadata": {
+    "generated_by": "User",
+    "model": "manual"
+  }
+}

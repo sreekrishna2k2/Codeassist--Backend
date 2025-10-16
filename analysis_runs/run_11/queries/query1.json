@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-16 23:28:03",
+  "user_query": "select indian custoemrs",
+  "sql_query": "SELECT\\n    ci.customer_id,\\n    ci.nationality,\\n    ci.current_city,\\n    ci.country_code,\\n    ci.age,\\n    ci.gender,\\n    ci.profession,\\n    ci.status\\nFROM\\n    customer_info ci\\nWHERE\\n    (LOWER(ci.nationality) = 'indian' OR LOWER(ci.country_code) = 'in')",
+  "commentary": "This query selects customers from the 'customer_info' table who are Indian. It checks for 'indian' in the 'nationality' field or 'in' (the country code for India) in the 'country_code' field, using LOWER() to ensure case-insensitive matching. The selected columns provide key customer details. No JOINs are needed as all relevant information is in the 'customer_info' table.",
+  "metadata": {
+    "generated_by": "SQL Writer Agent",
+    "model": "gpt-4.1"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "run_id": "run_81",
+  "created_at": "2025-09-19 16:27:22",
+  "status": "created",
+  "description_files": [
+    {
+      "input_file": "analysis_runs\\run_81\\output\\schema_analysis_credit_card_transactions.csv",
+      "output_file": "analysis_runs\\run_81\\descriptions\\schema_analysis_credit_card_transactions_with_descriptions.csv",
+      "timestamp": "2025-09-19 16:28:38",
+      "batch_size": 5,
+      "model": "gpt-3.5-turbo",
+      "fields_processed": 35
+    },
+    {
+      "input_file": "analysis_runs\\run_81\\output\\schema_analysis_customer_info.csv",
+      "output_file": "analysis_runs\\run_81\\descriptions\\schema_analysis_customer_info_with_descriptions.csv",
+      "timestamp": "2025-09-19 16:28:44",
+      "batch_size": 5,
+      "model": "gpt-3.5-turbo",
+      "fields_processed": 34
+    }
+  ],
+  "queries": [
+    {
+      "user_query": "users who use one card for transaction but have multiple cards",
+      "json_file": "analysis_runs\\run_81\\queries\\query1.json",
+      "timestamp": "2025-09-19 16:31:33",
+      "model": "gpt-4"
+    }
+  ],
+  "executions": [
+    {
+      "query_file": "analysis_runs\\run_81\\queries\\query4.json",
+      "result_file": "analysis_runs\\run_81\\results\\output_query1.csv",
+      "execution_time": 0.03552699089050293,
+      "timestamp": "2025-09-19 16:38:52"
+    },
+    {
+      "query_file": "analysis_runs\\run_81\\queries\\query5.json",
+      "result_file": "analysis_runs\\run_81\\results\\output_query1.csv",
+      "execution_time": 0.01150202751159668,
+      "timestamp": "2025-09-19 16:39:13"
+    },
+    {
+      "query_file": "analysis_runs\\run_81\\queries\\query6.json",
+      "result_file": "analysis_runs\\run_81\\results\\output_query1.csv",
+      "execution_time": 0.010417461395263672,
+      "timestamp": "2025-09-19 16:39:54"
+    },
+    {
+      "query_file": "analysis_runs\\run_81\\queries\\query7.json",
+      "result_file": "analysis_runs\\run_81\\results\\output_query1.csv",
+      "execution_time": 0.011034965515136719,
+      "timestamp": "2025-09-19 16:41:05"
+    }
+  ]
+}

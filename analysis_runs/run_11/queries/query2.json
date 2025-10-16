@@ -1,0 +1,13 @@
+{
+  "timestamp": "2025-09-16 23:39:57",
+  "user_query": "Modified query based on: add sorting by amount and limit to top 5",
+  "sql_query": "SELECT\\n    ci.customer_id,\\n    ci.nationality,\\n    ci.current_city,\\n    ci.country_code,\\n    ci.age,\\n    ci.gender,\\n    ci.profession,\\n    ci.status,\\n    ci.annual_income\\nFROM\\n    customer_info ci\\nWHERE\\n    (LOWER(ci.nationality) = 'indian' OR LOWER(ci.country_code) = 'in')\\nORDER BY\\n    ci.annual_income DESC\\nLIMIT 5",
+  "commentary": "The original query was modified to include sorting by the 'annual_income' field in descending order and limiting the results to the top 5. This was done to meet the additional instructions provided. The 'annual_income' field was also added to the SELECT clause to display the income of the customers in the result set. The rest of the query remains the same, selecting Indian customers based on the 'nationality' or 'country_code' fields.",
+  "metadata": {
+    "generated_by": "SQL Requirement Writer Agent",
+    "model": "gpt-4",
+    "base_query": "query1",
+    "additional_instructions": "add sorting by amount and limit to top 5",
+    "changes_made": "Added 'annual_income' to the SELECT clause. Added ORDER BY clause to sort by 'annual_income' in descending order. Added LIMIT clause to restrict the results to the top 5."
+  }
+}

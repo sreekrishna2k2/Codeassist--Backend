@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-19T14:17:48.683585",
+  "user_query": "Custom SQL Query",
+  "sql_query": "SELECT\n  cca.customer_id,\n  COUNT(cct.transaction_serial_number)\nAS transaction_count \nFROM credit_card_accounts cca JOIN credit_card_transactions cct \nON cca.customer_id = cct.customer_id \nWHERE cca.country = 'India' \nGROUP BY\n  cca.customer_id\nORDER BY\n  transaction_count DESC\nLIMIT 10",
+  "commentary": "Manually created SQL query",
+  "metadata": {
+    "generated_by": "User",
+    "model": "manual"
+  }
+}

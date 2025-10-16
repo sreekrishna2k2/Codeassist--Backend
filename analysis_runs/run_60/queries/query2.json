@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-18T18:24:01.193025",
+  "user_query": "Custom SQL Query",
+  "sql_query": "SELECT\n  ci.customer_id,\n  ci.age,\n  ci.gender,\n  ci.current_city,\n  ci.annual_income,\n  COUNT(ct.transaction_serial_number) AS total_transactions,\n  SUM(ct.amount) AS total_amount_spent\nFROM customer_info ci \nLEFT JOIN credit_card_transactions ct \nON ci.customer_id = ct.customer_id \nGROUP BY\n  ci.customer_id,\n  ci.age,\n  ci.gender,\n  ci.current_city,\n  ci.annual_income\nORDER BY\n  total_amount_spent DESC\nLIMIT 10;",
+  "commentary": "Manually created SQL query",
+  "metadata": {
+    "generated_by": "User",
+    "model": "manual"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-19 14:46:55",
+  "user_query": "select users from usa institution",
+  "sql_query": "SELECT ci.customer_id, ci.current_city, ci.nationality, ci.annual_income, cct.acquiring_inst FROM customer_info ci JOIN credit_card_transactions cct ON ci.customer_id = cct.customer_id WHERE cct.acquiring_inst LIKE 'HDFC2%'",
+  "commentary": "The query selects customer_id, current_city, nationality, and annual_income from the customer_info table and acquiring_inst from the credit_card_transactions table. The tables are joined on the customer_id field. The WHERE clause filters for records where the acquiring institution code starts with 'HDFC2', which according to the schema, represents USA institutions. The schema does not provide a direct field for the country of the institution, so the acquiring institution code is used as a proxy. If there were a direct field for the country of the institution, it would be more accurate to use that.",
+  "metadata": {
+    "generated_by": "SQL Writer Agent",
+    "model": "gpt-4"
+  }
+}

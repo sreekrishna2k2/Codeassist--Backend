@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-19 09:47:30",
+  "user_query": "users who use mastercard and are from india\n",
+  "sql_query": "-- List users who use Mastercard and are from India\\nSELECT\\n    cca.customer_id,\\n    cca.card_number,\\n    cca.product_name,\\n    cca.card_brand,\\n    cca.currency,\\n    cca.product_code\\nFROM\\n    credit_card_accounts AS cca\\n    INNER JOIN credit_card_products AS ccp\\n        ON cca.product_code = ccp.product_code\\nWHERE\\n    LOWER(cca.card_brand) = 'mastercard'\\n    AND (LOWER(cca.currency) = 'inr' OR LOWER(ccp.currency) = 'inr')\\n;",
+  "commentary": "This query retrieves users (customer_id and card_number) from the credit_card_accounts table who use Mastercard and are from India. The 'card_brand' field is filtered for 'mastercard' (case-insensitive). To determine if users are from India, the query checks if the currency in either the credit_card_accounts or credit_card_products table is 'INR' (Indian Rupee), using a case-insensitive comparison. The tables are joined on 'product_code' to ensure the correct product details are associated with each account. The selected fields provide relevant user and card information.",
+  "metadata": {
+    "generated_by": "SQL Writer Agent",
+    "model": "gpt-4.1"
+  }
+}

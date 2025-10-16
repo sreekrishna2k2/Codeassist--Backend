@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-19 13:56:12",
+  "user_query": "top 10 users based on their spending\n",
+  "sql_query": "-- NOTE: The provided schema does not contain any transaction or spending fields.\\n-- Assuming there is a missing 'transactions' table with fields: customer_id, amount, transaction_date, etc.\\n-- The following query is based on a typical structure for such a request.\\n\\nSELECT\\n    ci.customer_id,\\n    ci.nationality,\\n    ci.age,\\n    ci.current_city,\\n    SUM(t.amount) AS total_spending\\nFROM\\n    customer_info ci\\nJOIN\\n    transactions t ON ci.customer_id = t.customer_id\\nGROUP BY\\n    ci.customer_id,\\n    ci.nationality,\\n    ci.age,\\n    ci.current_city\\nORDER BY\\n    total_spending DESC\\nLIMIT 10;\\n",
+  "commentary": "The query assumes the existence of a 'transactions' table, which is not present in the provided schema but is necessary to calculate user spending. The query joins 'customer_info' (aliased as ci) with 'transactions' (aliased as t) on customer_id, sums the 'amount' field to get total spending per user, and selects the top 10 users by total spending. Additional customer details such as nationality, age, and current city are included for context. If the actual schema contains a different table or field for transaction amounts, the query should be adjusted accordingly.",
+  "metadata": {
+    "generated_by": "SQL Writer Agent",
+    "model": "gpt-4.1"
+  }
+}

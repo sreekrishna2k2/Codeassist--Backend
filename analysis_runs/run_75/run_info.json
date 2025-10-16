@@ -1,0 +1,31 @@
+{
+  "run_id": "run_75",
+  "created_at": "2025-09-19 14:07:49",
+  "status": "created",
+  "description_files": [
+    {
+      "input_file": "analysis_runs\\run_75\\output\\schema_analysis_test.csv",
+      "output_file": "analysis_runs\\run_75\\descriptions\\schema_analysis_test_with_descriptions.csv",
+      "timestamp": "2025-09-19 14:08:06",
+      "batch_size": 5,
+      "model": "gpt-3.5-turbo",
+      "fields_processed": 2
+    }
+  ],
+  "queries": [
+    {
+      "user_query": "Show me all users",
+      "json_file": "analysis_runs\\run_75\\queries\\query1.json",
+      "timestamp": "2025-09-19 14:08:17",
+      "model": "gpt-4.1"
+    }
+  ],
+  "executions": [
+    {
+      "query_file": "analysis_runs\\run_75\\queries\\query1.json",
+      "result_file": "analysis_runs\\run_75\\results\\output_query1.csv",
+      "execution_time": 0.0019745826721191406,
+      "timestamp": "2025-09-19 14:09:02"
+    }
+  ]
+}

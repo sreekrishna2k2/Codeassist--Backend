@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-19T13:39:36.539087",
+  "user_query": "Custom SQL Query",
+  "sql_query": "SELECT\n  ci.customer_id,\n  ci.age,\n  ci.current_city,\n  cca.card_number,\n  cca.product_name,\n  SUM(ct.amount)\nAS total_spent \nFROM credit_card_accounts cca \nINNER JOIN credit_card_products ccp \nON cca.product_code = ccp.product_code \nINNER JOIN credit_card_transactions ct \nON cca.customer_id = ct.customer_id \nAND cca.product_code = ct.product_code \nINNER JOIN customer_info ci \nON cca.customer_id = ci.customer_id \nWHERE ccp.card_type = 'MASTERCARD' \nAND ct.direction = 'Debit' \nGROUP BY\n  ci.customer_id,\n  ci.age,\n  ci.current_city,\n  cca.card_number,\n  cca.product_name\nORDER BY\n  total_spent DESC\nLIMIT 20",
+  "commentary": "Manually created SQL query",
+  "metadata": {
+    "generated_by": "User",
+    "model": "manual"
+  }
+}

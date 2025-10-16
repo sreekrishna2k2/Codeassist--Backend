@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-19 16:31:33",
+  "user_query": "users who use one card for transaction but have multiple cards",
+  "sql_query": "SELECT ci.customer_id, COUNT(DISTINCT cct.card_serial_number) AS num_cards, COUNT(DISTINCT cct.transaction_serial_number) AS num_transactions FROM customer_info ci JOIN credit_card_transactions cct ON ci.customer_id = cct.customer_id GROUP BY ci.customer_id HAVING num_cards > 1 AND num_transactions = 1",
+  "commentary": "This query retrieves the customer_id from the customer_info table (aliased as 'ci') and joins it with the credit_card_transactions table (aliased as 'cct') on the customer_id field. It then counts the distinct card_serial_number (representing different cards a customer has) and the distinct transaction_serial_number (representing different transactions a customer has made). The GROUP BY clause groups the results by customer_id. The HAVING clause filters the results to only include customers who have more than one card but have made only one transaction. This query assumes that each transaction_serial_number corresponds to a unique transaction and that each card_serial_number corresponds to a unique card. If these assumptions are not correct, the query may not return accurate results.",
+  "metadata": {
+    "generated_by": "SQL Writer Agent",
+    "model": "gpt-4"
+  }
+}

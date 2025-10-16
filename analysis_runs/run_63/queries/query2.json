@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-19T09:47:45.060267",
+  "user_query": "Custom SQL Query",
+  "sql_query": "-- List users who use Mastercard \nAND are \nFROM India\\nSELECT\\n cca.customer_id, \\n cca.card_number, \\n cca.product_name, \\n cca.card_brand, \\n cca.currency, \\n cca.product_code\\nFROM\\n credit_card_accounts AS cca\\n \nINNER JOIN credit_card_products AS ccp\\n \nON cca.product_code = ccp.product_code\\nWHERE\\n LOWER(cca.card_brand) = 'mastercard'\\n \nAND (LOWER(cca.currency) = 'inr' \nOR LOWER(ccp.currency) = 'inr')\\n;",
+  "commentary": "Manually created SQL query",
+  "metadata": {
+    "generated_by": "User",
+    "model": "manual"
+  }
+}

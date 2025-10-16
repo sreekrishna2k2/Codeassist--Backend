@@ -1,0 +1,13 @@
+{
+  "timestamp": "2025-09-18 18:24:18",
+  "user_query": "Modified query based on: who are from india",
+  "sql_query": "SELECT ci.customer_id, ci.age, ci.gender, ci.current_city, ci.annual_income, COUNT(ct.transaction_serial_number) AS total_transactions, SUM(ct.amount) AS total_amount_spent FROM customer_info ci LEFT JOIN credit_card_transactions ct ON ci.customer_id = ct.customer_id WHERE ci.country_code = 'IN' GROUP BY ci.customer_id, ci.age, ci.gender, ci.current_city, ci.annual_income ORDER BY total_amount_spent DESC LIMIT 10;",
+  "commentary": "The original SQL query was designed to retrieve the top 10 customers based on the total amount spent. The query joins the 'customer_info' and 'credit_card_transactions' tables on 'customer_id' and groups the results by customer details. The additional instruction was to filter the results to only include customers from India. To incorporate this, a WHERE clause was added to filter the 'country_code' to 'IN', which is the ISO country code for India.",
+  "metadata": {
+    "generated_by": "SQL Requirement Writer Agent",
+    "model": "gpt-4",
+    "base_query": "query2",
+    "additional_instructions": "who are from india",
+    "changes_made": "Added a WHERE clause to filter results to only include customers from India."
+  }
+}

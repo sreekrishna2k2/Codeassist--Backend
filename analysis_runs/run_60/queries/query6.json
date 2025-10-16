@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-18 22:12:09",
+  "user_query": "users from india",
+  "sql_query": "SELECT\\n    ci.customer_id,\\n    ci.age,\\n    ci.age_group,\\n    ci.marital_status,\\n    ci.current_city,\\n    ci.gender,\\n    ci.nationality,\\n    ci.profession,\\n    ci.customer_segment,\\n    ci.annual_income\\nFROM\\n    customer_info ci\\nWHERE\\n    ci.country_code = 'IN';",
+  "commentary": "This query retrieves all users from India by selecting relevant demographic and segmentation fields from the customer_info table. The WHERE clause filters records where the country_code is 'IN', which is the standard country code for India. Only the customer_info table is needed, as the request is for users (customers) from India, and this table contains the necessary country information. Table alias 'ci' is used for readability. The selected fields provide a comprehensive profile of each Indian user.",
+  "metadata": {
+    "generated_by": "SQL Writer Agent",
+    "model": "gpt-4.1"
+  }
+}

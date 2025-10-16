@@ -1,0 +1,39 @@
+{
+  "run_id": "run_11",
+  "created_at": "2025-09-16 23:26:53",
+  "status": "created",
+  "description_files": [
+    {
+      "input_file": "analysis_runs\\run_11\\output\\schema_analysis_customer_info.csv",
+      "output_file": "analysis_runs\\run_11\\descriptions\\schema_analysis_customer_info_with_descriptions.csv",
+      "timestamp": "2025-09-16 23:27:31",
+      "batch_size": 5,
+      "model": "gpt-3.5-turbo",
+      "fields_processed": 34
+    },
+    {
+      "input_file": "analysis_runs\\run_11\\output\\schema_analysis_customer_info.csv",
+      "output_file": "analysis_runs\\run_11\\descriptions\\schema_analysis_customer_info_with_descriptions.csv",
+      "timestamp": "2025-09-19 09:17:54",
+      "batch_size": 5,
+      "model": "gpt-3.5-turbo",
+      "fields_processed": 34
+    }
+  ],
+  "queries": [
+    {
+      "user_query": "select indian custoemrs",
+      "json_file": "analysis_runs\\run_11\\queries\\query1.json",
+      "timestamp": "2025-09-16 23:28:03",
+      "model": "gpt-4.1"
+    }
+  ],
+  "executions": [
+    {
+      "query_file": "analysis_runs\\run_11\\queries\\query1.json",
+      "result_file": "analysis_runs\\run_11\\results\\output_query1.csv",
+      "execution_time": 0.0030014514923095703,
+      "timestamp": "2025-09-16 23:33:17"
+    }
+  ]
+}

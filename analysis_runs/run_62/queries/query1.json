@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-19 09:16:23",
+  "user_query": "top 10 user from india\n",
+  "sql_query": "SELECT\nci.customer_id,\nci.age,\nci.gender,\nci.current_city,\nci.annual_income,\nCOUNT(ct.transaction_serial_number) AS total_transactions,\nSUM(ct.amount) AS total_amount\nFROM\ncustomer_info ci\nLEFT JOIN\ncredit_card_transactions ct\nON ci.customer_id = ct.customer_id\nWHERE\nci.country_code = 'IN'\nGROUP BY\nci.customer_id,\nci.age,\nci.gender,\nci.current_city,\nci.annual_income\nORDER BY\ntotal_amount DESC\nLIMIT 10;\n\",\n\"commentary\": \"This query retrieves the top 10 customers from India (where country_code = 'IN') based on their total transaction amount. It joins the customer_info (aliased as ci) and credit_card_transactions (aliased as ct) tables on customer_id. For each customer, it calculates the total number of transactions and the sum of transaction amounts. The results are grouped by customer_id and relevant demographic fields, ordered by total_amount in descending order, and limited to the top 10 users. This approach ensures that the most active or highest-spending Indian users are surfaced. The LEFT JOIN ensures that customers with no transactions are still included (with NULLs for transaction fields), but if you only want users with at least one transaction, you could use an INNER JOIN instead.\"\n}",
+  "commentary": "{\n\"sql_query\": \"",
+  "metadata": {
+    "generated_by": "SQL Writer Agent",
+    "model": "gpt-4.1"
+  }
+}

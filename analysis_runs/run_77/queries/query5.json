@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-19 14:43:48",
+  "user_query": "select customers with multiple cards",
+  "sql_query": "SELECT ci.customer_id, COUNT(DISTINCT cct.card_serial_number) AS num_cards FROM customer_info ci JOIN credit_card_transactions cct ON ci.customer_id = cct.customer_id GROUP BY ci.customer_id HAVING COUNT(DISTINCT cct.card_serial_number) > 1",
+  "commentary": "The query joins the 'customer_info' and 'credit_card_transactions' tables on the 'customer_id' field. It then groups the results by 'customer_id' and counts the distinct 'card_serial_number' for each customer. The HAVING clause filters out customers with only one card, leaving only those with multiple cards. The result is a list of customer IDs and the number of distinct cards each customer has. The assumption is that the 'card_serial_number' field uniquely identifies each card. If this is not the case, the query may not accurately identify customers with multiple cards.",
+  "metadata": {
+    "generated_by": "SQL Writer Agent",
+    "model": "gpt-4"
+  }
+}

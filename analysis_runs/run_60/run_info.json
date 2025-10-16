@@ -1,0 +1,125 @@
+{
+  "run_id": "run_60",
+  "created_at": "2025-09-18 18:21:26",
+  "status": "created",
+  "description_files": [
+    {
+      "input_file": "analysis_runs\\run_60\\output\\schema_analysis_credit_card_products.csv",
+      "output_file": "analysis_runs\\run_60\\descriptions\\schema_analysis_credit_card_products_with_descriptions.csv",
+      "timestamp": "2025-09-18 18:21:39",
+      "batch_size": 5,
+      "model": "gpt-3.5-turbo",
+      "fields_processed": 18
+    },
+    {
+      "input_file": "analysis_runs\\run_60\\output\\schema_analysis_credit_card_transactions.csv",
+      "output_file": "analysis_runs\\run_60\\descriptions\\schema_analysis_credit_card_transactions_with_descriptions.csv",
+      "timestamp": "2025-09-18 18:21:47",
+      "batch_size": 5,
+      "model": "gpt-3.5-turbo",
+      "fields_processed": 35
+    },
+    {
+      "input_file": "analysis_runs\\run_60\\output\\schema_analysis_customer_info.csv",
+      "output_file": "analysis_runs\\run_60\\descriptions\\schema_analysis_customer_info_with_descriptions.csv",
+      "timestamp": "2025-09-18 18:21:53",
+      "batch_size": 5,
+      "model": "gpt-3.5-turbo",
+      "fields_processed": 34
+    },
+    {
+      "input_file": "analysis_runs\\run_60\\output\\schema_analysis_imobile_user_session.csv",
+      "output_file": "analysis_runs\\run_60\\descriptions\\schema_analysis_imobile_user_session_with_descriptions.csv",
+      "timestamp": "2025-09-18 18:21:58",
+      "batch_size": 5,
+      "model": "gpt-3.5-turbo",
+      "fields_processed": 23
+    },
+    {
+      "input_file": "analysis_runs\\run_60\\output\\schema_analysis_credit_card_products.csv",
+      "output_file": "analysis_runs\\run_60\\descriptions\\schema_analysis_credit_card_products_with_descriptions.csv",
+      "timestamp": "2025-09-18 18:22:29",
+      "batch_size": 5,
+      "model": "gpt-3.5-turbo",
+      "fields_processed": 18
+    },
+    {
+      "input_file": "analysis_runs\\run_60\\output\\schema_analysis_credit_card_transactions.csv",
+      "output_file": "analysis_runs\\run_60\\descriptions\\schema_analysis_credit_card_transactions_with_descriptions.csv",
+      "timestamp": "2025-09-18 18:22:37",
+      "batch_size": 5,
+      "model": "gpt-3.5-turbo",
+      "fields_processed": 35
+    },
+    {
+      "input_file": "analysis_runs\\run_60\\output\\schema_analysis_customer_info.csv",
+      "output_file": "analysis_runs\\run_60\\descriptions\\schema_analysis_customer_info_with_descriptions.csv",
+      "timestamp": "2025-09-18 18:22:43",
+      "batch_size": 5,
+      "model": "gpt-3.5-turbo",
+      "fields_processed": 34
+    },
+    {
+      "input_file": "analysis_runs\\run_60\\output\\schema_analysis_imobile_user_session.csv",
+      "output_file": "analysis_runs\\run_60\\descriptions\\schema_analysis_imobile_user_session_with_descriptions.csv",
+      "timestamp": "2025-09-18 18:22:46",
+      "batch_size": 5,
+      "model": "gpt-3.5-turbo",
+      "fields_processed": 23
+    },
+    {
+      "input_file": "analysis_runs\\run_60\\output\\schema_analysis_credit_card_products.csv",
+      "output_file": "analysis_runs\\run_60\\descriptions\\schema_analysis_credit_card_products_with_descriptions.csv",
+      "timestamp": "2025-09-18 22:11:12",
+      "batch_size": 5,
+      "model": "gpt-3.5-turbo",
+      "fields_processed": 18
+    },
+    {
+      "input_file": "analysis_runs\\run_60\\output\\schema_analysis_credit_card_transactions.csv",
+      "output_file": "analysis_runs\\run_60\\descriptions\\schema_analysis_credit_card_transactions_with_descriptions.csv",
+      "timestamp": "2025-09-18 22:11:18",
+      "batch_size": 5,
+      "model": "gpt-3.5-turbo",
+      "fields_processed": 35
+    },
+    {
+      "input_file": "analysis_runs\\run_60\\output\\schema_analysis_customer_info.csv",
+      "output_file": "analysis_runs\\run_60\\descriptions\\schema_analysis_customer_info_with_descriptions.csv",
+      "timestamp": "2025-09-18 22:11:24",
+      "batch_size": 5,
+      "model": "gpt-3.5-turbo",
+      "fields_processed": 34
+    },
+    {
+      "input_file": "analysis_runs\\run_60\\output\\schema_analysis_imobile_user_session.csv",
+      "output_file": "analysis_runs\\run_60\\descriptions\\schema_analysis_imobile_user_session_with_descriptions.csv",
+      "timestamp": "2025-09-18 22:11:29",
+      "batch_size": 5,
+      "model": "gpt-3.5-turbo",
+      "fields_processed": 23
+    }
+  ],
+  "queries": [
+    {
+      "user_query": "top 10 customers\n",
+      "json_file": "analysis_runs\\run_60\\queries\\query1.json",
+      "timestamp": "2025-09-18 18:23:59",
+      "model": "gpt-4.1"
+    },
+    {
+      "user_query": "users from india",
+      "json_file": "analysis_runs\\run_60\\queries\\query6.json",
+      "timestamp": "2025-09-18 22:12:09",
+      "model": "gpt-4.1"
+    }
+  ],
+  "executions": [
+    {
+      "query_file": "analysis_runs\\run_60\\queries\\query4.json",
+      "result_file": "analysis_runs\\run_60\\results\\output_query1.csv",
+      "execution_time": 0.008339643478393555,
+      "timestamp": "2025-09-18 18:24:27"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+customer_id,nationality,current_city,country_code,age,gender,profession,status
+RIM31429110,Indian,Dubai,AE,36,F,Accountant,Active
+RIM40158366,Indian,Bangalore,AE,44,O,Teacher,Closed
+RIM42614537,British,London,IN,40,O,Accountant,Active
+RIM34627347,Indian,Delhi,CA,18,O,Student,Active
+RIM64193837,American,Hyderabad,IN,41,O,Business Owner,Active
+RIM19832887,British,New York,IN,55,M,Retired,Active
+RIM47393469,Indian,Chennai,US,30,O,Teacher,Dormant
+RIM22534217,Indian,London,AE,25,M,Engineer,Active
+RIM32151928,Indian,London,IN,40,F,Accountant,Active
+RIM91321540,British,Abu Dhabi,IN,40,O,Business Owner,Active
+RIM83715012,Australian,New York,IN,27,M,Retired,Active
+RIM80591959,Indian,Dubai,CA,35,O,Consultant,Active
+RIM40532691,Indian,Mumbai,US,47,M,Engineer,Active
+RIM61185849,British,Singapore,IN,42,O,Engineer,Active
+RIM63339667,American,Singapore,IN,37,F,Manager,Active
+RIM25659979,Canadian,London,IN,56,M,Retired,Active
+RIM69509870,Indian,Bangalore,AU,39,F,Accountant,Closed
+RIM75802771,Indian,Singapore,GB,42,O,Retired,Active
+RIM46663833,Canadian,Bangalore,IN,39,F,Lawyer,Dormant
+RIM33581357,Indian,Abu Dhabi,CA,49,O,Accountant,Active
+RIM33068427,Emirati,New York,IN,29,F,Accountant,Active
+RIM46866075,Indian,Hyderabad,GB,41,F,Engineer,Active
+RIM43554863,British,Hyderabad,IN,42,O,Teacher,Closed
+RIM48668339,Indian,Singapore,US,37,O,Teacher,Active
+RIM29163535,British,Singapore,IN,35,M,Accountant,Active
+RIM29834119,Indian,Abu Dhabi,AU,56,M,Consultant,Active
+RIM48626436,Indian,Dubai,CA,34,M,Lawyer,Active
+RIM16813620,British,Chennai,IN,47,M,Consultant,Dormant
+RIM34800912,Emirati,Dubai,IN,40,F,Consultant,Active
+RIM51361818,Indian,Delhi,AU,44,M,Accountant,Dormant
+RIM60418290,Canadian,Mumbai,IN,41,M,Retired,Active
+RIM25145751,Indian,London,AE,29,M,Business Owner,Active
+RIM70369365,Australian,Delhi,IN,29,F,Business Owner,Active
+RIM75847681,Indian,Bangalore,AU,28,O,Business Owner,Active
+RIM46207439,Indian,Dubai,US,37,O,Engineer,Active
+RIM85678734,Australian,Hyderabad,IN,55,O,Doctor,Active
+RIM88147469,Indian,Chennai,CA,45,F,Doctor,Active
+RIM23102741,Indian,Chennai,GB,25,M,Manager,Active
+RIM75998330,Singaporean,Mumbai,IN,43,O,Doctor,Active
+RIM38644905,Indian,Delhi,SG,27,O,Engineer,Active
+RIM68315400,Australian,London,IN,50,M,Engineer,Active
+RIM26205010,Indian,Singapore,US,45,F,Retired,Active
+RIM70693413,Indian,Chennai,IN,28,M,Engineer,Active
+RIM23613510,Indian,Delhi,IN,38,M,Manager,Active
+RIM36799898,British,London,IN,18,F,Accountant,Active
+RIM40365724,Singaporean,Singapore,IN,40,O,Student,Active
+RIM26143959,Indian,Abu Dhabi,AE,28,M,Accountant,Dormant
+RIM93625419,Indian,Hyderabad,AE,36,M,Business Owner,Active
+RIM15205303,British,Dubai,IN,44,O,Manager,Active
+RIM75441993,Emirati,London,IN,53,F,Retired,Active
+RIM60076822,Australian,Dubai,IN,29,O,Doctor,Active
+RIM89715138,American,Delhi,IN,47,O,Consultant,Active
+RIM66213840,Singaporean,Bangalore,IN,18,F,Teacher,Active
+RIM41474764,Indian,Delhi,AU,25,F,Student,Active
+RIM23776553,Canadian,London,IN,26,M,Student,Active
+RIM55816176,Indian,Chennai,GB,43,O,Retired,Active
+RIM24464073,Australian,London,IN,38,F,Business Owner,Active
+RIM31599504,Indian,Singapore,US,45,O,Retired,Active
+RIM53075436,Indian,New York,SG,30,O,Student,Active
+RIM66936428,Indian,Mumbai,AU,30,M,Consultant,Active
+RIM69890694,Emirati,Dubai,IN,39,M,Teacher,Active
+RIM70863732,Indian,Chennai,US,47,M,Doctor,Active
+RIM60335658,Australian,Hyderabad,IN,38,M,Business Owner,Active
+RIM92569402,Indian,Dubai,AU,28,M,Lawyer,Active
+RIM71363812,American,Dubai,IN,27,O,Business Owner,Active
+RIM56155452,Indian,Singapore,CA,32,F,Accountant,Active
+RIM19581091,Indian,London,CA,21,F,Doctor,Active
+RIM43382936,Indian,New York,GB,35,O,Manager,Active
+RIM89890579,British,Delhi,IN,42,M,Accountant,Active
+RIM50912093,Indian,Dubai,SG,38,M,Doctor,Active
+RIM15335477,Indian,Dubai,US,28,O,Manager,Active
+RIM99522760,Emirati,Singapore,IN,22,M,Retired,Active
+RIM72663022,Australian,Bangalore,IN,52,O,Doctor,Active
+RIM92720444,Indian,London,IN,38,F,Consultant,Active
+RIM19342578,Indian,Singapore,AU,39,O,Doctor,Active
+RIM50229795,Canadian,Chennai,IN,44,O,Student,Active
+RIM77340900,Indian,Delhi,SG,56,F,Business Owner,Active
+RIM98089763,Singaporean,Chennai,IN,62,M,Lawyer,Active
+RIM81473736,Indian,Abu Dhabi,AE,45,O,Lawyer,Active
+RIM82562419,Indian,Delhi,US,34,O,Engineer,Active
+RIM75663681,Indian,Dubai,CA,21,F,Manager,Active
+RIM73246028,British,Singapore,IN,18,M,Teacher,Active
+RIM31173338,Australian,Abu Dhabi,IN,18,M,Business Owner,Active
+RIM53712695,Singaporean,Bangalore,IN,26,M,Doctor,Active
+RIM33536332,Canadian,Hyderabad,IN,29,M,Retired,Active
+RIM13328008,Canadian,Hyderabad,IN,36,F,Doctor,Active
+RIM29278938,Indian,Hyderabad,IN,31,O,Engineer,Active
+RIM64704189,American,New York,IN,28,O,Manager,Active
+RIM93906615,Indian,Bangalore,GB,38,F,Doctor,Active
+RIM79386899,Indian,Mumbai,CA,39,M,Doctor,Active
+RIM76167803,Emirati,Singapore,IN,47,M,Retired,Active
+RIM26373347,Singaporean,Hyderabad,IN,30,M,Consultant,Active
+RIM98698490,Indian,Chennai,SG,45,M,Consultant,Active
+RIM20498581,Indian,Mumbai,US,18,O,Accountant,Active
+RIM73282209,Indian,Delhi,AE,38,F,Manager,Active
+RIM79174131,Indian,New York,US,55,F,Business Owner,Active
+RIM65486872,Singaporean,Delhi,IN,35,F,Engineer,Active
+RIM22458031,Indian,Bangalore,CA,30,O,Engineer,Active
+RIM65304811,Indian,Singapore,US,36,M,Manager,Active
+RIM60259138,Indian,Bangalore,AE,33,O,Lawyer,Active
+RIM76166580,Canadian,London,IN,18,F,Accountant,Active
+RIM29108179,Indian,Singapore,US,25,O,Engineer,Active
+RIM12130654,Indian,New York,SG,58,F,Retired,Active
+RIM61908845,Indian,Hyderabad,GB,47,M,Doctor,Closed
+RIM35749878,Indian,Dubai,SG,20,F,Accountant,Active
+RIM18321798,Indian,New York,SG,65,O,Teacher,Active
+RIM55582551,Indian,Singapore,GB,32,O,Teacher,Active
+RIM33392072,Indian,Abu Dhabi,IN,50,M,Engineer,Active
+RIM54136340,Australian,Mumbai,IN,18,M,Student,Active
+RIM88851835,Indian,New York,IN,41,M,Accountant,Closed
+RIM53904009,Australian,London,IN,46,M,Consultant,Active
+RIM53401695,American,Hyderabad,IN,57,F,Doctor,Active
+RIM33310374,British,Bangalore,IN,38,F,Retired,Active
+RIM69240493,Singaporean,Singapore,IN,51,F,Teacher,Active
+RIM29154679,Indian,Abu Dhabi,IN,18,M,Teacher,Active
+RIM70486666,Singaporean,Abu Dhabi,IN,22,O,Doctor,Active
+RIM74142265,Indian,Abu Dhabi,GB,22,M,Doctor,Active
+RIM99379971,Indian,Singapore,SG,37,O,Manager,Closed
+RIM72233240,Indian,London,GB,38,M,Teacher,Active
+RIM87186069,Indian,Dubai,GB,36,M,Student,Active
+RIM91359046,Indian,Hyderabad,AU,37,M,Doctor,Active
+RIM44987131,Australian,Delhi,IN,31,F,Retired,Active
+RIM91014793,Indian,Dubai,IN,34,O,Manager,Active
+RIM57584523,American,Mumbai,IN,49,O,Teacher,Active
+RIM20050169,Indian,Abu Dhabi,CA,33,M,Retired,Active
+RIM33637158,Emirati,Delhi,IN,41,F,Accountant,Active
+RIM82950883,Indian,Chennai,IN,31,O,Student,Closed
+RIM25735123,Indian,London,AU,58,F,Teacher,Active
+RIM32122351,Indian,Singapore,AE,39,F,Teacher,Active
+RIM54468774,American,Hyderabad,IN,41,O,Business Owner,Active
+RIM22631766,British,Chennai,IN,40,F,Teacher,Active
+RIM68624154,Indian,Dubai,CA,26,O,Business Owner,Dormant
+RIM70473000,Indian,Abu Dhabi,AU,50,O,Doctor,Active
+RIM95108432,Canadian,London,IN,41,O,Accountant,Active
+RIM66873060,American,Dubai,IN,26,O,Doctor,Active
+RIM87364953,Emirati,New York,IN,40,F,Accountant,Active
+RIM82149862,Indian,Singapore,IN,39,M,Lawyer,Active
+RIM87476147,Indian,Hyderabad,AU,37,M,Consultant,Active
+RIM80220858,Indian,Bangalore,GB,45,M,Consultant,Active
+RIM94320873,Indian,Singapore,AU,43,M,Engineer,Active
+RIM62504528,Indian,Delhi,CA,25,F,Lawyer,Active
+RIM27370722,Indian,Bangalore,CA,37,F,Engineer,Active
+RIM68258950,Emirati,Mumbai,IN,49,O,Engineer,Active
+RIM67917038,Australian,Mumbai,IN,53,M,Engineer,Active
+RIM46278860,American,Abu Dhabi,IN,41,F,Engineer,Active
+RIM84277127,Canadian,Dubai,IN,31,O,Engineer,Active
+RIM38839191,Indian,New York,US,32,O,Doctor,Active
+RIM84434303,Indian,Chennai,CA,34,M,Retired,Closed
+RIM27688813,American,Chennai,IN,35,F,Student,Active
+RIM99654194,Indian,Hyderabad,SG,24,F,Doctor,Dormant
+RIM27187635,Indian,New York,US,42,O,Lawyer,Closed
+RIM75082169,Indian,Abu Dhabi,AE,30,O,Lawyer,Active
+RIM37874581,Canadian,Mumbai,IN,52,M,Consultant,Active
+RIM83227680,Indian,Abu Dhabi,AU,55,F,Accountant,Active
+RIM32121549,American,Hyderabad,IN,59,M,Consultant,Active

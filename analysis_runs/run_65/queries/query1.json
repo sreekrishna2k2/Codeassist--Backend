@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-19 13:39:30",
+  "user_query": "users who spend the most and use mastercard",
+  "sql_query": "SELECT\nci.customer_id,\nci.age,\nci.current_city,\ncca.card_number,\ncca.product_name,\nSUM(ct.amount) AS total_spent\nFROM\ncredit_card_accounts cca\nINNER JOIN credit_card_products ccp\nON cca.product_code = ccp.product_code\nINNER JOIN credit_card_transactions ct\nON cca.customer_id = ct.customer_id\nAND cca.product_code = ct.product_code\nINNER JOIN customer_info ci\nON cca.customer_id = ci.customer_id\nWHERE\nccp.card_type = 'MASTERCARD'\nAND ct.direction = 'Debit'\nGROUP BY\nci.customer_id,\nci.age,\nci.current_city,\ncca.card_number,\ncca.product_name\nORDER BY\ntotal_spent DESC\nLIMIT 20\n\",\n\"commentary\": \"This query identifies users who spend the most and use Mastercard credit cards. It joins the credit_card_accounts table with credit_card_products to filter for Mastercard card_type, then joins with credit_card_transactions to sum up all debit (spending) transactions per user. The customer_info table is joined to provide demographic details. The results are grouped by customer and card, ordered by total spending in descending order, and limited to the top 20 spenders. Only debit transactions are considered to reflect actual spending.\"\n}",
+  "commentary": "{\n\"sql_query\": \"",
+  "metadata": {
+    "generated_by": "SQL Writer Agent",
+    "model": "gpt-4.1"
+  }
+}

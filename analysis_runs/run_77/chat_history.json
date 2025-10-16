@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1758277419125",
+    "userQuery": "select customers with multiple cards",
+    "sqlQuery": "SELECT ci.customer_id, COUNT(DISTINCT cct.card_serial_number) AS num_cards FROM customer_info ci JOIN credit_card_transactions cct ON ci.customer_id = cct.customer_id GROUP BY ci.customer_id HAVING COUNT(DISTINCT cct.card_serial_number) > 1",
+    "commentary": "This query retrieves customers with multiple cards. It first joins the 'customer_info' table (aliased as 'ci') and the 'credit_card_transactions' table (aliased as 'cct') on the 'customer_id' field. It then groups the results by 'customer_id' and counts the distinct 'card_serial_number' for each customer. The HAVING clause filters out customers with only one card, leaving only those with multiple cards. The result is a list of customer IDs and the number of distinct cards each customer has. The tables used are 'customer_info' and 'credit_card_transactions', which are related by the 'customer_id' field. The assumption is that the 'card_serial_number' field in the 'credit_card_transactions' table uniquely identifies each card. If this is not the case, the query may not accurately identify customers with multiple cards.",
+    "timestamp": "2025-09-19T10:23:39.125Z",
+    "executed": false
+  },
+  {
+    "id": "1758273415304",
+    "userQuery": "select users from usa institution",
+    "sqlQuery": "SELECT ci.customer_id, ci.current_city, ci.nationality, ci.annual_income, cct.acquiring_inst FROM customer_info ci JOIN credit_card_transactions cct ON ci.customer_id = cct.customer_id WHERE cct.acquiring_inst LIKE 'HDFC2%'",
+    "commentary": "The query selects customer_id, current_city, nationality, and annual_income from the customer_info table and acquiring_inst from the credit_card_transactions table. The tables are joined on the customer_id field. The WHERE clause filters for records where the acquiring institution code starts with 'HDFC2', which according to the schema, represents USA institutions. The schema does not provide a direct field for the country of the institution, so the acquiring institution code is used as a proxy. If there were a direct field for the country of the institution, it would be more accurate to use that.",
+    "timestamp": "2025-09-19T09:16:55.304Z",
+    "executed": false
+  },
+  {
+    "id": "1758273228649",
+    "userQuery": "select customers with multiple cards",
+    "sqlQuery": "SELECT ci.customer_id, COUNT(DISTINCT cct.card_serial_number) AS num_cards FROM customer_info ci JOIN credit_card_transactions cct ON ci.customer_id = cct.customer_id GROUP BY ci.customer_id HAVING COUNT(DISTINCT cct.card_serial_number) > 1",
+    "commentary": "The query joins the 'customer_info' and 'credit_card_transactions' tables on the 'customer_id' field. It then groups the results by 'customer_id' and counts the distinct 'card_serial_number' for each customer. The HAVING clause filters out customers with only one card, leaving only those with multiple cards. The result is a list of customer IDs and the number of distinct cards each customer has. The assumption is that the 'card_serial_number' field uniquely identifies each card. If this is not the case, the query may not accurately identify customers with multiple cards.",
+    "timestamp": "2025-09-19T09:13:48.649Z",
+    "executed": false
+  },
+  {
+    "id": "1758273172739",
+    "userQuery": "Refined query2: and also have done a transaction in recent month",
+    "sqlQuery": "SELECT ci.customer_id, COUNT(DISTINCT cct.card_serial_number) AS num_cards, COUNT(DISTINCT cct.transaction_serial_number) AS num_transactions FROM customer_info ci JOIN credit_card_transactions cct ON ci.customer_id = cct.customer_id WHERE cct.transaction_date >= DATE_SUB(CURRENT_DATE, INTERVAL 1 MONTH) GROUP BY ci.customer_id HAVING num_cards > 1 AND num_transactions = 1",
+    "commentary": "The original query was designed to select customers who have more than one card and exactly one transaction. The additional instruction was to also consider only those customers who have done a transaction in the recent month. To incorporate this, a WHERE clause was added to filter out transactions that are older than one month from the current date. The DATE_SUB function was used to subtract one month from the current date. The >= operator was used to include transactions that happened exactly one month ago.",
+    "timestamp": "2025-09-19T09:12:52.739Z",
+    "executed": false
+  },
+  {
+    "id": "1758273078104",
+    "userQuery": "customers who have multiple cards, but only use one card",
+    "sqlQuery": "SELECT ci.customer_id, COUNT(DISTINCT cct.card_serial_number) AS num_cards, COUNT(DISTINCT cct.transaction_serial_number) AS num_transactions FROM customer_info ci JOIN credit_card_transactions cct ON ci.customer_id = cct.customer_id GROUP BY ci.customer_id HAVING num_cards > 1 AND num_transactions = 1",
+    "commentary": "The query first joins the 'customer_info' and 'credit_card_transactions' tables on the 'customer_id' field. It then groups the results by 'customer_id' and counts the distinct 'card_serial_number' and 'transaction_serial_number' for each customer. The HAVING clause filters out customers who have more than one card but only one transaction, which implies they only use one card. The assumption here is that a unique 'transaction_serial_number' corresponds to a unique card usage. If a customer has multiple cards but all transactions have the same 'transaction_serial_number', it means they are using only one card. The tables used are 'customer_info' and 'credit_card_transactions', which are related by 'customer_id'.",
+    "timestamp": "2025-09-19T09:11:18.104Z",
+    "executed": false
+  }
+]

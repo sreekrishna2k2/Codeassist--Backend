@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-18 18:23:59",
+  "user_query": "top 10 customers\n",
+  "sql_query": "SELECT\nci.customer_id,\nci.age,\nci.gender,\nci.current_city,\nci.annual_income,\nCOUNT(ct.transaction_serial_number) AS total_transactions,\nSUM(ct.amount) AS total_amount_spent\nFROM\ncustomer_info ci\nLEFT JOIN\ncredit_card_transactions ct\nON ci.customer_id = ct.customer_id\nGROUP BY\nci.customer_id,\nci.age,\nci.gender,\nci.current_city,\nci.annual_income\nORDER BY\ntotal_amount_spent DESC\nLIMIT 10;\n\",\n\"commentary\": \"This query identifies the 'top 10 customers' based on their total amount spent using credit card transactions. It joins the 'customer_info' table (aliased as ci) with the 'credit_card_transactions' table (aliased as ct) on the customer_id field. For each customer, it aggregates the total number of transactions and the total amount spent. The results are ordered in descending order of total_amount_spent, and only the top 10 customers are returned. Additional customer demographic fields (age, gender, current_city, annual_income) are included for context. A LEFT JOIN is used to ensure customers with no transactions are still included (with NULLs for transaction data), but if you only want customers with at least one transaction, you can change LEFT JOIN to INNER JOIN.\"\n}",
+  "commentary": "{\n\"sql_query\": \"",
+  "metadata": {
+    "generated_by": "SQL Writer Agent",
+    "model": "gpt-4.1"
+  }
+}

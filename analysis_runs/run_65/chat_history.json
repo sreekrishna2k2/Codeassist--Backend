@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1758269469192",
+    "userQuery": "Refined query2: the users are from india",
+    "sqlQuery": "SELECT ci.customer_id, ci.age, ci.current_city, cca.card_number, cca.product_name, SUM(ct.amount) AS total_spent FROM credit_card_accounts cca INNER JOIN credit_card_products ccp ON cca.product_code = ccp.product_code INNER JOIN credit_card_transactions ct ON cca.customer_id = ct.customer_id AND cca.product_code = ct.product_code INNER JOIN customer_info ci ON cca.customer_id = ci.customer_id WHERE ccp.card_type = 'MASTERCARD' AND ct.direction = 'Debit' AND ci.current_city IN (SELECT city_name FROM indian_cities) GROUP BY ci.customer_id, ci.age, ci.current_city, cca.card_number, cca.product_name ORDER BY total_spent DESC LIMIT 20",
+    "commentary": "The original SQL query was designed to retrieve information about customers who have made debit transactions using a Mastercard. The query was modified to incorporate the additional instruction that the customers are from India. This was achieved by adding a condition in the WHERE clause to filter for customers whose current city is in the list of Indian cities. Note that this assumes the existence of a table 'indian_cities' with a column 'city_name' that contains the names of all cities in India.",
+    "timestamp": "2025-09-19T08:11:09.192Z",
+    "executed": false
+  },
+  {
+    "id": "1758269453333",
+    "userQuery": "Refined query2: the users are from india",
+    "sqlQuery": "SELECT ci.customer_id, ci.age, ci.current_city, cca.card_number, cca.product_name, SUM(ct.amount) AS total_spent FROM credit_card_accounts cca INNER JOIN credit_card_products ccp ON cca.product_code = ccp.product_code INNER JOIN credit_card_transactions ct ON cca.customer_id = ct.customer_id AND cca.product_code = ct.product_code INNER JOIN customer_info ci ON cca.customer_id = ci.customer_id WHERE ccp.card_type = 'MASTERCARD' AND ct.direction = 'Debit' AND ci.current_city IN (SELECT DISTINCT current_city FROM customer_info WHERE country_code = 'IN') GROUP BY ci.customer_id, ci.age, ci.current_city, cca.card_number, cca.product_name ORDER BY total_spent DESC LIMIT 20",
+    "commentary": "The original SQL query was designed to retrieve the top 20 customers who have spent the most using their MASTERCARD credit cards. The additional instruction was to limit the query to customers from India. To incorporate this, I added a condition in the WHERE clause to filter out customers whose current city is not in India. This was achieved by subquerying the customer_info table for distinct current cities where the country code is 'IN', which stands for India.",
+    "timestamp": "2025-09-19T08:10:53.333Z",
+    "executed": false
+  },
+  {
+    "id": "1758269370175",
+    "userQuery": "users who spend the most and use mastercard",
+    "sqlQuery": "SELECT\nci.customer_id,\nci.age,\nci.current_city,\ncca.card_number,\ncca.product_name,\nSUM(ct.amount) AS total_spent\nFROM\ncredit_card_accounts cca\nINNER JOIN credit_card_products ccp\nON cca.product_code = ccp.product_code\nINNER JOIN credit_card_transactions ct\nON cca.customer_id = ct.customer_id\nAND cca.product_code = ct.product_code\nINNER JOIN customer_info ci\nON cca.customer_id = ci.customer_id\nWHERE\nccp.card_type = 'MASTERCARD'\nAND ct.direction = 'Debit'\nGROUP BY\nci.customer_id,\nci.age,\nci.current_city,\ncca.card_number,\ncca.product_name\nORDER BY\ntotal_spent DESC\nLIMIT 20\n\",\n\"commentary\": \"This query identifies users who spend the most and use Mastercard credit cards. It joins the credit_card_accounts table with credit_card_products to filter for Mastercard card_type, then joins with credit_card_transactions to sum up all debit (spending) transactions per user. The customer_info table is joined to provide demographic details. The results are grouped by customer and card, ordered by total spending in descending order, and limited to the top 20 spenders. Only debit transactions are considered to reflect actual spending.\"\n}",
+    "commentary": "{\n\"sql_query\": \"",
+    "timestamp": "2025-09-19T08:09:30.175Z",
+    "executed": false
+  }
+]

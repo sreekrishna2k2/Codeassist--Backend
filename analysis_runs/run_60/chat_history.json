@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1758213729517",
+    "userQuery": "users from india",
+    "sqlQuery": "SELECT\\n    ci.customer_id,\\n    ci.age,\\n    ci.age_group,\\n    ci.marital_status,\\n    ci.current_city,\\n    ci.gender,\\n    ci.nationality,\\n    ci.profession,\\n    ci.customer_segment,\\n    ci.annual_income\\nFROM\\n    customer_info ci\\nWHERE\\n    ci.country_code = 'IN';",
+    "commentary": "This query retrieves all users from India by selecting relevant demographic and segmentation fields from the customer_info table. The WHERE clause filters records where the country_code is 'IN', which is the standard country code for India. Only the customer_info table is needed, as the request is for users (customers) from India, and this table contains the necessary country information. Table alias 'ci' is used for readability. The selected fields provide a comprehensive profile of each Indian user.",
+    "timestamp": "2025-09-18T16:42:09.517Z",
+    "executed": false
+  },
+  {
+    "id": "1758200126902",
+    "userQuery": "Refined query4: change country to singapore",
+    "sqlQuery": "SELECT ci.customer_id, ci.age, ci.gender, ci.current_city, ci.annual_income, COUNT(ct.transaction_serial_number) AS total_transactions, SUM(ct.amount) AS total_amount_spent FROM customer_info ci LEFT JOIN credit_card_transactions ct ON ci.customer_id = ct.customer_id WHERE ci.country_code = 'SG' GROUP BY ci.customer_id, ci.age, ci.gender, ci.current_city, ci.annual_income ORDER BY total_amount_spent DESC LIMIT 10;",
+    "commentary": "The original SQL query was designed to fetch the top 10 customers from India (country code 'IN') based on the total amount spent. The additional instruction was to change the country to Singapore. This was achieved by simply replacing 'IN' with 'SG' in the WHERE clause of the query. The rest of the query remains the same, as the additional instruction did not require any other changes.",
+    "timestamp": "2025-09-18T12:55:26.902Z",
+    "executed": false
+  },
+  {
+    "id": "1758200058651",
+    "userQuery": "Refined query2: who are from india",
+    "sqlQuery": "SELECT ci.customer_id, ci.age, ci.gender, ci.current_city, ci.annual_income, COUNT(ct.transaction_serial_number) AS total_transactions, SUM(ct.amount) AS total_amount_spent FROM customer_info ci LEFT JOIN credit_card_transactions ct ON ci.customer_id = ct.customer_id WHERE ci.country_code = 'IN' GROUP BY ci.customer_id, ci.age, ci.gender, ci.current_city, ci.annual_income ORDER BY total_amount_spent DESC LIMIT 10;",
+    "commentary": "The original SQL query was designed to retrieve the top 10 customers based on the total amount spent. The query joins the 'customer_info' and 'credit_card_transactions' tables on 'customer_id' and groups the results by customer details. The additional instruction was to filter the results to only include customers from India. To incorporate this, a WHERE clause was added to filter the 'country_code' to 'IN', which is the ISO country code for India.",
+    "timestamp": "2025-09-18T12:54:18.651Z",
+    "executed": false
+  },
+  {
+    "id": "1758200041245",
+    "userQuery": "Saved as query2",
+    "sqlQuery": "SELECT\n  ci.customer_id,\n  ci.age,\n  ci.gender,\n  ci.current_city,\n  ci.annual_income,\n  COUNT(ct.transaction_serial_number) AS total_transactions,\n  SUM(ct.amount) AS total_amount_spent\nFROM customer_info ci \nLEFT JOIN credit_card_transactions ct \nON ci.customer_id = ct.customer_id \nGROUP BY\n  ci.customer_id,\n  ci.age,\n  ci.gender,\n  ci.current_city,\n  ci.annual_income\nORDER BY\n  total_amount_spent DESC\nLIMIT 10;",
+    "commentary": "Saved query (not executed).",
+    "timestamp": "2025-09-18T12:54:01.245Z",
+    "executed": false
+  },
+  {
+    "id": "1758200039888",
+    "userQuery": "top 10 customers\n",
+    "sqlQuery": "SELECT\nci.customer_id,\nci.age,\nci.gender,\nci.current_city,\nci.annual_income,\nCOUNT(ct.transaction_serial_number) AS total_transactions,\nSUM(ct.amount) AS total_amount_spent\nFROM\ncustomer_info ci\nLEFT JOIN\ncredit_card_transactions ct\nON ci.customer_id = ct.customer_id\nGROUP BY\nci.customer_id,\nci.age,\nci.gender,\nci.current_city,\nci.annual_income\nORDER BY\ntotal_amount_spent DESC\nLIMIT 10;\n\",\n\"commentary\": \"This query identifies the 'top 10 customers' based on their total amount spent using credit card transactions. It joins the 'customer_info' table (aliased as ci) with the 'credit_card_transactions' table (aliased as ct) on the customer_id field. For each customer, it aggregates the total number of transactions and the total amount spent. The results are ordered in descending order of total_amount_spent, and only the top 10 customers are returned. Additional customer demographic fields (age, gender, current_city, annual_income) are included for context. A LEFT JOIN is used to ensure customers with no transactions are still included (with NULLs for transaction data), but if you only want customers with at least one transaction, you can change LEFT JOIN to INNER JOIN.\"\n}",
+    "commentary": "{\n\"sql_query\": \"",
+    "timestamp": "2025-09-18T12:53:59.888Z",
+    "executed": false
+  }
+]

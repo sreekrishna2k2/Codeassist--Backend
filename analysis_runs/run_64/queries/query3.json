@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-09-19T13:37:00.359763",
+  "user_query": "Custom SQL Query",
+  "sql_query": "SELECT\nci.customer_id,\nSUM(ct.amount) AS total_spent\nFROM\ncredit_card_transactions ct\nINNER JOIN customer_info ci\nON ct.customer_id = ci.customer_id\nWHERE\nci.country_code = 'IN'\nAND ct.direction = 'Debit'\nGROUP BY\nci.customer_id\nORDER BY\ntotal_spent DESC\nLIMIT 10;\n",
+  "commentary": "Manually created SQL query",
+  "metadata": {
+    "generated_by": "User",
+    "model": "manual"
+  }
+}
